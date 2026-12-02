@@ -2,7 +2,7 @@
 
 Signal HUD single-page developer portfolio showcasing full-stack Java, Spring Boot, React, and MySQL projects.
 
-**Live site:** https://YOUR-SITE-URL/
+**Live site:** https://my-portfolio-nine-neon-75.vercel.app
 
 ## Tech stack
 
