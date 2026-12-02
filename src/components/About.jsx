@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { aboutContent, personalInfo, skillGroups } from '../data/portfolioData'
+import { aboutContent, academy, personalInfo, skillGroups } from '../data/portfolioData'
 import ScrambleText from './ScrambleText'
 
 // Load optional portrait asset if present in src/assets/about/
@@ -90,7 +90,7 @@ export default function About() {
                 <>
                   <img
                     src={portraitSrc}
-                    alt={`${personalInfo.name} — ${personalInfo.role}`}
+                    alt={`${personalInfo.name} — Software Development Engineer, Java Full Stack Software Engineer, Associate Java Software Engineer, Backend Development Engineer, ${academy.name} student`}
                     className="h-full w-full object-cover grayscale contrast-125"
                   />
                   <div

@@ -1,11 +1,35 @@
-# SHAIK NAGUR JANI — Developer Portfolio
+# SHAIK NAGUR JANI — Portfolio
 
-Single-page developer portfolio built with React 19, Vite, Tailwind CSS 4, GSAP (with ScrollTrigger), Lenis, Three.js, and EmailJS.
+Signal HUD single-page developer portfolio showcasing full-stack Java, Spring Boot, React, and MySQL projects.
+
+**Live site:** https://YOUR-SITE-URL/
+
+## Tech stack
+
+- React 19
+- Vite
+- Tailwind CSS 4
+- GSAP + ScrollTrigger
+- Lenis
+- three.js
+- EmailJS
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+## Environment variables
+
+Create a `.env.local` file in the project root to enable direct EmailJS form submissions (without these values, the contact form falls back to opening your email app):
+
+- `VITE_EMAILJS_SERVICE_ID`
+- `VITE_EMAILJS_TEMPLATE_ID`
+- `VITE_EMAILJS_PUBLIC_KEY`
+
+---
 
 Built during the placement training program at [TAP Academy](https://thetapacademy.com/) (full-stack development, AI and augmented reality training).
-
-## Scripts
-
-- `npm run dev` — Start local development server
-- `npm run lint` — Run oxlint checks
-- `npm run build` — Build production bundle into `dist/`
